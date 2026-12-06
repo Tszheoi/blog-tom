@@ -723,7 +723,7 @@ export async function onRequest(ctx) {
         return html(LOGIN_HTML('密码不对'), 401);
       }
       const token = await makeSession(cfg.secret);
-      const cookie = `${COOKIE}=${encodeURIComponent(token)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${SESSION_DAYS * 86400}`;
+      const cookie = `${COOKIE}=${encodeURIComponent(token)}; Path=/; HttpOnly; Secure; SameSite=Lax`;
       // 表单提交则跳转，JSON 则返回 ok
       if (ct.includes('application/json')) {
         return json({ ok: true }, 200, { 'set-cookie': cookie });

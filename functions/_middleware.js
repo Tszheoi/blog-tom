@@ -43,7 +43,7 @@ function cfg(env) {
 async function makeCookie(c, ms) {
   const payload = b64url(enc.encode(JSON.stringify({ exp: Date.now() + ms })));
   const sig = await hmac(c.secret, payload);
-  return `${COOKIE}=${payload}.${sig}; Path=/; Max-Age=${Math.floor(ms / 1000)}; HttpOnly; Secure; SameSite=Lax`;
+  return `${COOKIE}=${payload}.${sig}; Path=/; HttpOnly; Secure; SameSite=Lax`;
 }
 
 async function loggedIn(request, c) {
