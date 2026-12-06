@@ -6,7 +6,7 @@
 //   ADMIN_SECRET   用于给 cookie 签名（复用后台密钥）
 //   SITE_NAME      可选，密码页上显示的站名
 
-const COOKIE = 'site_gate';
+const COOKIE = 'site_gate_v2';
 const DAYS = 30;
 const EXCLUDE = [/^\/tsz(\/|$)/, /^\/favicon/i, /^\/apple-touch-icon/i];
 

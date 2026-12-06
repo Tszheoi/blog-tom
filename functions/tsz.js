@@ -10,7 +10,7 @@
 //
 // 安全：GitHub Token 只存在于服务端环境变量，绝不下发到浏览器。
 
-const COOKIE = 'blog_admin';
+const COOKIE = 'blog_admin_v2';
 const SESSION_DAYS = 7;
 const POSTS_DIR = 'content/posts';
 
